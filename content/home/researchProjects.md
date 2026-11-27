@@ -33,9 +33,4 @@ date_format = "Jan 2006"
 
   <li><p style="margin-bottom: 1em;">基于绿色发展的保险资产配置研究<br>
   <span style="font-size: 0.95em; color: #555;">国家自然科学基金面上项目（No. 72371256）</span></p></li>
-  <li><p style="margin-bottom: 1em;">企业金融化对研发创新的挤出效应及动机研究<br>
-  <span style="font-size: 0.95em; color: #555;">国家社会科学基金一般项目（No. 21CTJ013）</span></p></li>
-
-  <li><p style="margin-bottom: 1em;">企业金融化引发的系统性风险统计监测研究<br>
-  <span style="font-size: 0.95em; color: #555;">国家社会科学基金青年项目（No. 21CTJ014）</span></p></li>
 </ul>
