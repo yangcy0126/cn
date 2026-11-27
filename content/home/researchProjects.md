@@ -23,7 +23,7 @@ date_format = "Jan 2006"
   <span style="font-size: 0.95em; color: #555;">国家社会科学基金重大项目（No. 26ZDA032）</span></p></li>
 
   <li><p style="margin-bottom: 1em;">金融数字化与金融风险治理研究<br>
-  <span style="font-size: 0.95em; color: #555;">国家社会科学基金重点项目（No. 24AZD019）</span></p></li>
+  <span style="font-size: 0.95em; color: #555;">国家社会科学基金重点项目（No. 24AZD019），结项获评“优秀”</span></p></li>
 
   <li><p style="margin-bottom: 1em;">数字金融赋能与风险协调的统计监测研究<br>
   <span style="font-size: 0.95em; color: #555;">国家社会科学基金一般项目（No. 24BTJ039）</span></p></li>
